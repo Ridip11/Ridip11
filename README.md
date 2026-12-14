@@ -68,3 +68,19 @@ Building practical solutions through technology, creativity, and continuous lear
 ### Current Focus
 
 Developing practical software solutions, expanding my technical skills, and exploring the intersection of technology, security, and business.
+
+
+---
+
+### GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Ridip11&show_icons=true&theme=github_dark&hide_border=true" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ridip11&layout=compact&theme=github_dark&hide_border=true" width="38%" />
+</p>
+
+### Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Ridip11&theme=github-dark-blue&hide_border=true" />
+</p>
