@@ -81,7 +81,7 @@ life simulation game inspired by Nepali culture and society.
 
 ### Software Developer Intern
 
-**October 2024 – 2025 | Full-time | Remote**
+**October 2024 – 2025 | Full-time | **
 
 - Shadowed software developers to understand professional
   software development practices and workflows.
