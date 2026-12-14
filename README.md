@@ -26,7 +26,9 @@ Building practical solutions through technology, creativity, and continuous lear
 
 | Project | Description | Tech Stack | Status |
 |---|---|---|---|
-| DSquareCafe | Undergraduate Computer Science capstone project | HTML, CSS, JavaScript, MySQL | Completed |
+
+| [D'Square Café](https://github.com/Ridip11/DSquareCafe) | Bakery café web platform — Undergraduate capstone | HTML, CSS, JavaScript, MySQL | Archived |
+
 | NepLife | A Nepali life simulation game | Dart, Flutter | In Development |
 
 ---
