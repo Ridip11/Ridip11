@@ -24,17 +24,31 @@ Building practical solutions through technology, creativity, and continuous lear
 
 ### Featured Projects
 
-| Project | Description | Status |
-|---|---|---|
-| DSquareCafe | Undergraduate Computer Science capstone project | Completed |
-| NepLife | A Nepali life simulation game | In Development |
+| Project | Description | Tech Stack | Status |
+|---|---|---|---|
+| DSquareCafe | Undergraduate Computer Science capstone project | HTML, CSS, JavaScript, MySQL | Completed |
+| NepLife | A Nepali life simulation game | Dart, Flutter | In Development |
 
 ---
 
 ### Technologies & Tools
 
+**Programming & Markup Languages**
+
 <p>
-  <img src="https://skillicons.dev/icons?i=dart,flutter,git,github" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,dart" />
+</p>
+
+**Frameworks & Databases**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=flutter,mysql" />
+</p>
+
+**Development Tools & Version Control**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github" />
 </p>
 
 ---
@@ -42,6 +56,7 @@ Building practical solutions through technology, creativity, and continuous lear
 ### Areas of Interest
 
 - Software Engineering
+- Web Development
 - Cybersecurity
 - Game Development
 - Database Management
