@@ -66,15 +66,15 @@ life simulation game inspired by Nepali culture and society.
 
 ---
 
-
 ## Project Portfolio
 
-| Project | Development Period | Technologies | Status |
+| Project | Description | Technologies | Status |
 |---|---|---|---|
-| [WMFP](https://github.com/Ridip11/Weight-Management-Planner) | 2021–2022 | Java | Archived |
-| [D'Square Café](https://github.com/Ridip11/DSquareCafe) | 2023–2024 | HTML, CSS, JavaScript, MySQL | Archived |
-| [Endless Runner Game](https://github.com/Ridip11/Endless-Runner-Game) | Earlier Project | JavaScript, TypeScript | Archived |
-| NepLife | 2026–Present | Dart, Flutter | In Development |
+| [Weight Management & Fitness Planner](https://github.com/Ridip11/fitness-planner-javafx) | Desktop application for calorie tracking, workout logging, and fitness progress management. Originally developed in 2021–2022 and reconstructed in 2026. | Java, JavaFX, Maven, JUnit, CSS | Released v1.0.0 |
+| [D'Square Café](https://github.com/Ridip11/DSquareCafe) | Bakery café web platform — Undergraduate capstone | HTML, CSS, JavaScript, MySQL | Archived |
+| Web-Based Endless Runner | Experimental browser-based endless runner game | JavaScript, TypeScript | Reconstruction |
+| NepLife | Choice-driven mobile life simulation game inspired by Nepali culture | Dart, Flutter | In Development |
+
 
 ## Professional Experience
 
